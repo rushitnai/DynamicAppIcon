@@ -22,7 +22,15 @@ To prevent this jarring user experience, this app relies on `<activity-alias>` d
 
 ## 📱 Screenshots
 
+## 📱 Screenshots
 
+### Home Screen
+<img src="https://github.com/user-attachments/assets/319d271b-13c9-477d-ba65-fde2bfff6d20" width="300" alt="Home Screen" />
+
+---
+
+### In-App Selection UI
+<img src="https://github.com/user-attachments/assets/a89baffa-6ea6-4889-a2f1-9ce6f49a5866" width="300" alt="App Screen" />
 
 ## 💻 Tech Stack
 
