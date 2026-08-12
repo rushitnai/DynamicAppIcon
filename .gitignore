@@ -1,0 +1,16 @@
+# IDE files
+/.idea/
+*.iml
+*.iws
+
+# Gradle and Build files
+.gradle/
+/build/
+*/build/
+
+# Local configuration
+local.properties
+
+# OS specific files
+.DS_Store
+Thumbs.db

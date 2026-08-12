@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DynamicAppIcon"
+        tools:targetApi="31">
+
+        <!--
+            MainActivity acts as the entry point for the app but has no launcher 
+            intent filter itself. The activity-aliases below dictate which icon 
+            appears on the user's home screen.
+        -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.DynamicAppIcon" />
+
+        <!--
+            DEFAULT ICON
+            Enabled by default so the app is accessible immediately after install.
+            Other aliases are disabled by default to prevent duplicate icons.
+        -->
+        <activity-alias
+            android:name="com.rush.dynamicappicon.DefaultIcon"
+            android:targetActivity=".MainActivity"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- DIWALI ICON (initially disabled) -->
+        <activity-alias
+            android:name="com.rush.dynamicappicon.DiwaliIcon"
+            android:targetActivity=".MainActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_diwali"
+            android:roundIcon="@mipmap/ic_launcher_diwali_round"
+            android:label="@string/app_name_diwali">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- INDEPENDENCE DAY ICON (initially disabled) -->
+        <activity-alias
+            android:name="com.rush.dynamicappicon.IndependenceIcon"
+            android:targetActivity=".MainActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_independence"
+            android:roundIcon="@mipmap/ic_launcher_independence_round"
+            android:label="@string/app_name_independence">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+    </application>
+
+</manifest>
